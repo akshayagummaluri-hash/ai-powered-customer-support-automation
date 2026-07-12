@@ -1,0 +1,8 @@
+{
+  "name": "Salesforce Agentforce Support Automation",
+  "description": "An AI-powered Salesforce Service Cloud and Agentforce simulator with real-time routing flows, warranty approvals, support queues, dashboards, and an interactive customer-facing AI Service Agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
